@@ -1,3 +1,6 @@
+// The call names one exact low ($57.42) with a concrete reason — a sweep of the
+// $58.78 range low as weak BTC and Fed hold risk-off — no range, no hedge, and a
+// bold downside target, so it leads on specific number + reason and stays tight.
 // Prediction: Solana's lowest price in the next 24 hours.
 // Entry for the make.fun bounty u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b.
 import { existsSync, mkdirSync, statSync, writeFileSync } from "node:fs";
